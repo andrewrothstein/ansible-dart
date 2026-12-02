@@ -1,6 +1,6 @@
 ---
-dart_os: '{{ dart_os_map[ansible_system] }}'
-dart_arch: '{{ dart_arch_map[ansible_architecture] }}'
+dart_os: '{{ dart_os_map[ansible_facts["system"]] }}'
+dart_arch: '{{ dart_arch_map[ansible_facts["architecture"]] }}'
 dart_platform: '{{ dart_os }}-{{ dart_arch }}'
 dart_url: '{{ dart_mirror }}/{{ dart_channel }}/release/{{ dart_ver }}/sdk/dartsdk-{{ dart_platform }}-release.zip'
 dart_tmp_zip: '{{ dart_tmp_dir | default("/tmp") }}/dartsdk-{{ dart_ver }}-{{ dart_platform }}-release.zip'
