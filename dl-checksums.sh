@@ -10,14 +10,21 @@ dl()
     local channel=$2
     local os=$3
     local arch=$4
+    local optional=${5:-}
     local platform="${os}-${arch}"
     local url=$MIRROR/$channel/release/$ver/sdk/dartsdk-${platform}-release.zip.sha256sum
     local code
     code=$(curl -sSL --proto '=https' --tlsv1.2 -o /dev/null -w '%{http_code}' "$url")
-    if [ "$code" = 404 ]
+    if [ "$code" = 404 ] && [ -n "$optional" ]
     then
-        # platform not published for this version (e.g. ia32 since 3.8)
+        # optional platform not published for this version (e.g. ia32 since 3.8)
+        echo "skipping $platform for $ver: not published" >&2
         return 0
+    fi
+    if [ "$code" != 200 ]
+    then
+        echo "missing checksum file $url (HTTP $code)" >&2
+        exit 1
     fi
     local sum
     sum=$(curl -fsSL --proto '=https' --tlsv1.2 "$url" | awk '{print $1}')
@@ -34,17 +41,17 @@ dl_ver() {
     local ver=$1
     local channel=stable
     printf "  '%s':\n" "$ver"
-    printf "    %s:\n" $channel
-    dl $ver $channel macos x64
-    dl $ver $channel macos arm64
-    dl $ver $channel linux x64
-    dl $ver $channel linux ia32
-    dl $ver $channel linux arm
-    dl $ver $channel linux arm64
-    dl $ver $channel windows ia32
-    dl $ver $channel windows x64
+    printf "    %s:\n" "$channel"
+    dl "$ver" "$channel" macos x64
+    dl "$ver" "$channel" macos arm64
+    dl "$ver" "$channel" linux x64
+    dl "$ver" "$channel" linux ia32 optional
+    dl "$ver" "$channel" linux arm
+    dl "$ver" "$channel" linux arm64
+    dl "$ver" "$channel" windows ia32 optional
+    dl "$ver" "$channel" windows x64
 }
 
-for v in "${@:-3.14.3}"; do
+for v in "${@:-3.14.4}"; do
     dl_ver "$v"
 done
