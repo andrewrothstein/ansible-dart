@@ -10,6 +10,7 @@ dart_arch_map:
   aarch64: arm64
   arm64: arm64
   x86: ia32
+  riscv64: riscv64
   x86_64: x64
 dart_parent_install_dir: /usr/local
 dart_mirror: https://storage.googleapis.com/dart-archive/channels
@@ -74,6 +75,8 @@ dart_checksums:
       linux-arm: sha256:75d1f5969ae12298d27b00bbe5866cdfcad422102929b52dc035c264ecc979a9
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c993247b5adaab432fbb4d4b144d5a52c4c4011656312d2b008ef6ec51eaeadb
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:94a9a2ffd96891a7ccea154a840bd6ac672b92217fbf11643a796778b72af844
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.3/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:7decdf5bcad3bd87aac2309ab673266ad365838766ce600b29cb6f44a12c0dc2
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -90,6 +93,8 @@ dart_checksums:
       linux-arm: sha256:00e855429cd7345a56235a7b216967d23c22d0c1a0417249c4323b1cbfe9af62
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.5/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:0482ba914c7e9befc67d1ff0057bfcae354d6cfeb0d4716f1ff44623089a2688
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.5/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:56b82e0c280fac0d2ec67444dbea3f995bf5983e936fbae90ff13c41365e3cbf
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.5/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:acf55ccb75a204b7e6caf9ee57fa2687bc90e4c8389c781204ff0df2792a1d82
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.5/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -108,6 +113,8 @@ dart_checksums:
       linux-arm: sha256:3eae7ed5773c125165d123a235bac9956981cfdf164059806ed69a6feefc1eda
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.6/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:8e71b0c958a587c83ecd6c8cc637bc624bb85bc64e877e9ea00831a659a904b1
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.6/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:7f145aa741b1fd8916dd2b895a5f75f53b251429c8868edcf687ed4c4c20e160
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.6/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:6624c52325a5fa24100fd0f2e879070abbba48504249bbaf589fb41a14d57cff
       # https://storage.googleapis.com/dart-archive/channels/stable/release/2.17.6/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -414,6 +421,8 @@ dart_checksums:
       linux-arm: sha256:2bb8a9faf7de11294c6c0f327cb7c328357f8872a5112e7d3abe6d35bc5d8199
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:dcf3c8116070c77f2376cbbd5229712a4e6874ef66438c0611e2ef23f69b2862
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:88725a1a360997dc55f716fe8afa6b251ee06af32c2bdc607dd8e22d6902d16f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.3/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:f2b2c4a876828a6fb62214f9e2a8553881028ac1c4bbe0a0c3ef6bf5aaaba340
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -432,6 +441,8 @@ dart_checksums:
       linux-arm: sha256:7b9f271fdec969529402d793b6a5d4c4006b986d027311f13b213be3199c9869
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:5a3084385df7014fea762fbb8cb985364f65a041a1446db6955cdac670cc8038
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:2d78c1899499b2fe7dcc7f3573114ea18ad5123e410d5311b8868946ca23b274
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.4/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:8ee5bfd68fd10679333dbc389853a9f0a80ec6011c717b5199f36f1fdeba81d6
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -450,6 +461,8 @@ dart_checksums:
       linux-arm: sha256:9b08a544e8e6438c136fcef04348e0b796ee4125eab291b2657b56b3df60e8dc
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.5/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:aa840a615e90fc26ca0ca348be8359b254a144cff6a0e2c3f7eb361ed9aef393
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.5/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:5624e959d5b6279285d5da6887fa90fff234208c67a073a7bc71109a51cef720
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.5/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:7f77eb64949f717c698c7ef9f8099cc5a08a281cbf71657256af852c00beff85
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.5/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -468,6 +481,8 @@ dart_checksums:
       linux-arm: sha256:ee647813284e4464a46ffcf9af36ef8d891494056238f7b52a0485fcdefedb5a
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.6/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:9818a37dd39e8e91a0159bdd2522213f9d36bbd99b715465b4606190e6ae41c3
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.6/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:2f5e7d22f912934e320d6220497f28d8230fd4d74db08eb1c057e2391d9370e3
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.6/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:f01dae5d80655a5c457bda24473e684a45b92c650c3feebedf585dec3c76f88d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.2.6/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -486,6 +501,8 @@ dart_checksums:
       linux-arm: sha256:6a394b1206a73001193befa7aecbfb6bc8c8d154ed4d3018ea9fc9c4c321ea4d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:a26b4f98e7b7fb6feb8abe4864ab5c890434b0a048220e27f1886b7435c1321d
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:88066733cc26ba070d03c2bc61a88de029aee5f9309b7e83b51252f84556f31c
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.2/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:47cdcc00eb45ff40b0469dd6e025eed921de24cca3ea9605d49ece585d331464
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -504,6 +521,8 @@ dart_checksums:
       linux-arm: sha256:84bd6dc6036993b8d2b41a2012d914a28d9f2e3800fd63ae02d21fb56c467c6f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c3473f681de8717134212c4cabd98ef25ec45c0adddd34e3b0d99431a606bdc9
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:a05aad12ea1c651b3e0a3fc8c0a417353f54cdb07ffa31a724b0f768ab0af1f7
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.4/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:8b7670535db808558a733e4c20fde0968cb62bcf7e0e696428278f8be1dbd006
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.3.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -522,6 +541,8 @@ dart_checksums:
       linux-arm: sha256:5553cfc3940dcece763683d71b23055bda2fcffa9fa1eaee721c1b5af2c73f61
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:227562fab85cd9e7e842d282af376af0b4a717010b568016e0dd3b8524e7ac10
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:93b48d51022134848b823bbe7d23ebe022417efec357580016f8c0ebf7656da6
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.0/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:0445e6a1a1337e2ec1789ccac8cf74d37574b3db385a65d6c4f543a5bc6bfeec
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -540,6 +561,8 @@ dart_checksums:
       linux-arm: sha256:e04cfe81672dcc126640669f6fc881ba154028e3f2ee22b57b13d0cb54007b9e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:84bc75b0ec3eb5b18690bde364a5a144ccf110f4599c4a2a7d2747d08d9383a8
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:4771aa9b87d2a4eb0f13e32cdfaad3b0c9ddfccec397cf414a46d59a1b265e87
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.1/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:2ab698a9408ebcc2cdc27535ced17ff9d030c12aecdc643c17dfbfc3ebc03548
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -558,6 +581,8 @@ dart_checksums:
       linux-arm: sha256:11a6e8ee6f0f449fb1f1657cb35acea3f75234de02c735fd06fc61ccb6dfd1eb
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:4e0ce122acc157d3177c0911c79ec25560d6465d8adc17a4de10d824aa14d0de
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:0102202a0f48c9cd365a9a92fead9eb3bf489d0b1f2e4db72112c14003d6ce7d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.2/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:a1a2582d4c214d1324bbb52a1b0aff74014d0f57b5aec9703a3783f5a39b7264
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.4.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -576,6 +601,8 @@ dart_checksums:
       linux-arm: sha256:dec85f8439ae55f30cc29ad80b6486acd20c97b25dcaa1b3d05caab36c980323
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:ee2cbcc36a190a883254ddc28ef772c15735022bfc5cfc11a56dbaebd5353903
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:a9efaa34f0d96e971850a126a180256228428cf75921d7a6626f84fe8722f643
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.0/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:f89a1e8e850dc593a101b91c10bc8e5b90983f122628e09407b622facf2bf9e7
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -594,6 +621,8 @@ dart_checksums:
       linux-arm: sha256:bb3633bc6a32cf676b9824421bbb1639c05c821dc3fde9727f62ba9eaf349ffe
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:1bb01530d5caa7d623f3ea30307aa129d84e8fca9d63b36240ed8c3bfcdc9653
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:276ac6ec1f795487312d9932875ca4b164fe84087dfdafa7efe3ad3c74eb0754
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.1/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:6f29e1eb3ced69628fc51cfa58dfa8200fde1e0ce6cd14282e1b8e602bb02ba5
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -612,6 +641,8 @@ dart_checksums:
       linux-arm: sha256:6be11d8bf7e9f4b9a04ba3169be9af7f407f73c0eee60c0081c5f3871762489c
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:0a382412154fc12ce6dd6d25903281e3c33922b0d3857bc541baea054f09a1f2
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:db992347d0bab44ec6df1faac25ca73c5e12840e9f3a638cbd6a87d741655f50
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.2/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:b2656907cbe5b637d91379cbdb890e46fce655e845e7a2471f89751405840519
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -630,6 +661,8 @@ dart_checksums:
       linux-arm: sha256:30b485142f9bde8a967114a9094d499bdbb1bd3a101adadd5268ce1ac4c617db
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:fe82992506112aaf63aebbe2716c133db30ba2c98d97926c0947a2d8d023e5e6
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:f6a88808393ecb3a569e6f281d2a54c634190a248ecf6c50dc638eae6e78e7e0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.3/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:f8505781fbacb12c07e6739e8172e41fff5c8ecdc55ea8b4805e522a01d85ecb
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -648,6 +681,8 @@ dart_checksums:
       linux-arm: sha256:f56d635ae4119f78ed887eaf8fb5e7821405fc10816d8ef42d3a9105c7ffb1f4
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:a91d64dd3173349cee58c82f5ebf18bb9670f65eecc26d5684124c3def3f83ec
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:a85e10cbceba76daaec39ef708cea44ea187b7d99e36bf5a946504d28f053723
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.4/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:fa08e0c7957c3b56986a22c85bb406f060df8ec7f3332cbbf0b04dc6e5ce3678
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.5.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -666,6 +701,8 @@ dart_checksums:
       linux-arm: sha256:7281158159d65d35d0bee46a97eb425f3efcb53ca3e52fd4901aac47da8af3fc
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:0f82f10f808c7003d0d03294ae9220b5e0824ab3d2d19b4929d4fa735254e7bf
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:8e9f000b878cdda974f0f747382da75f55b3a323354e44f9aee68e4bf16e3898
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.0/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:8a83065e1c4628c5c038d67659dd33c7d5e414f121f4d8eadb2cda69b9c752c0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -684,6 +721,8 @@ dart_checksums:
       linux-arm: sha256:2792acd3abfba7f3d61fef7d0973bbd8069f5f0ebaa3a4bc47222cbf8d4811bf
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:9192cc5efe2af1ff91aae692950550ae4eb649656e5e003c76b4ed55c328154e
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:d4a9eced6fe23fd1e3be93792bb0a9e199ce8fcfb01bba2901043078c998dc84
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.1/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:aff542b7b672ca0c971165bf3789b176bc668e96ce31ec596d5f4c582c23703d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -702,6 +741,8 @@ dart_checksums:
       linux-arm: sha256:fb06585de5d9b2aacbf8970be69c91292b29b4dab315b84789f0fe528675ae16
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:f475db0944922d9925b4a4266c31f8fafd39b01a3cc130422e785c8276eb13e5
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:e9669e57d59c7065f4738df2f76bf0b9ac5a1cd58ffa808ec79e407fcecdac1d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.2/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:050a4b4bbf4d0d11097d953efde4cb4c2ef7d6971ddc19b5a332088ea24320d0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.6.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -720,6 +761,8 @@ dart_checksums:
       linux-arm: sha256:03842c2037f99450a1433f5dab9dc1820686eadf92f517929d0306cbbe92ecd2
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:7c849abc0d06a130d26d71490d5f2b4b2fe1ca477b1a9cee6b6d870e6f9d626f
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:a2fcd271ac8803e0df04f3edb8adf3d45ac40b599921ff65e5e7ef394805399f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.0/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:5496a5db92a9d7091a901ff18f707ff7328e25dd3abdaa08be53248dddc336e9
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -738,6 +781,8 @@ dart_checksums:
       linux-arm: sha256:199ed39b5f5c90bd26f3d1560959a2a81786be752f779abc7e3f933fc149c890
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:ea91ddbf7d0278b377e3c47175ce4f5da726e9a81d49b987f13eadcf969847fe
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:18cf6ad9c495cf4811b068103b07625324bd78102231c1f794f4565361e7b624
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.1/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:97d85fc4ee4f0b452881c1f82e98e7d2b95ce3ceb981cc9e3c000e0215fa1ba8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -756,6 +801,8 @@ dart_checksums:
       linux-arm: sha256:7376e09dbb66aa8af25423a67c36f0ccb771ee280f12ed8157f1e26095abe67e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:3452ccad61e057eb7fa17e85ed1aa035d44c36e33dac07655717798f47e64ca8
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:c3c83d8333eb1a502a1dc2bcd65da70f773a6667c970c1cf54dc0c99a83e400e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.2/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:03f7fae9b2440cf4794c4d823ff063af229cef09297495f1f2c7d5c1ce8ec185
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -774,6 +821,8 @@ dart_checksums:
       linux-arm: sha256:c518909142c6c3110ff8818445d2359103deb20d9136188c8ca3529403b84a4d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:16546f4cd27fca883eee7f1e7597f409a67e0254174443aff6f62c35c9ff78ad
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:9387e9fe30f680debb96b0fc361b6938749e5c6b6145f280a2be5e3cb0be6560
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.3/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:0d85099365651c9c472e84e89f5819003ea01353915c4abbe589efcbe946ae98
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.7.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -792,6 +841,8 @@ dart_checksums:
       linux-arm: sha256:9a83fea7025762811432a62eb409554f1425c004f7cb24bba396097ee5b36488
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:5e6ba94c6077b30dc9485841c70a4d8a6ffa34ea35ccd138b2c218089e9ff525
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:976fb50e3391affda72ff6656a9633b26d5f60445c5e9cdadb2b8f679d295001
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.0/sdk/dartsdk-windows-ia32-release.zip.sha256sum
       windows-ia32: sha256:787ea851ffbcb8147c6bfb4c544a9771a2f6abea73bc09feba3f9ff03f7feca9
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
@@ -808,6 +859,8 @@ dart_checksums:
       linux-arm: sha256:02adb724b0b684573f7630b3d79ef729f8cf9fff561f5170bcc195ee2477e1e6
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:78a3240097bee3b79b009c69ead22e1aaedededcbe093eaa980084c5661096c8
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:cef4f424f5d9aaecbac6d080c05f3d620e1e82f6a2454c4652cf75d51d7a41f8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:ea9a316616b7892707cb3837ac1ca0622df841e61ccd5a5dc6547deda67c1441
   '3.8.2':
@@ -822,6 +875,8 @@ dart_checksums:
       linux-arm: sha256:250c7e7f77456213c6bdd90c731dfac77c3406a9832f3d2ba1719500f1af239e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:6057db4cd909e37ec5f7dcf34ac0a65bc34fb41330b4c3718c43db1a50e8906f
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:9f43ea17168881898d4d6bfffe67a256a4940cec828f45d20d27c608fef78dc0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:378a8cdc6a87ba003f85fc6e1329536640bbb06585a7d27573e77a53b7d66d0c
   '3.8.3':
@@ -836,6 +891,8 @@ dart_checksums:
       linux-arm: sha256:61ef78b034bc9b8f2b1a27166c30eccac2b1b5c7c491fdfaf50d9137d89328d7
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:2396d820adbd3bd15f334cdb1aefbbc32f473d1fdf06315af122dcd7c7269671
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:5fd73be2de39ae5d6d3fd1b757c0cfed3e03b5796cacc59ec5bc56a8a963844e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.8.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:533958288cbfae2668699348135c912891981f5c387ecac1704a02bc86932f33
   '3.9.0':
@@ -850,6 +907,8 @@ dart_checksums:
       linux-arm: sha256:c2bc9f74f3d77ff5e2d66b10eb9acb81e1978ef7ec88772a8a0231d0dbc526ac
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:e9a028b0be5325e2cbf5118ab6c6c407d302fb220ae5dc7d9d6f5648676fb724
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:81df475711bf672ef4d04bcbef3cc563b6e9224ba0742f73cd538ff649361d74
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:2ff493a784daa8d9d80380c47856e09830cf0e9b9a9ce0d86780769f40290604
   '3.9.1':
@@ -864,6 +923,8 @@ dart_checksums:
       linux-arm: sha256:1cf6cd418109de72da92ed60e133bebcf5535adb2220ba7928d79d1d0c2a453d
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:d8ec9c7f0ae8f242ea9c76b9846aaeffd484c656879befd8e8ee7fc1e8d167db
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:61ece7d18acf3479e10b4caaa50b75efc3ff3831b0d150c0e60205f242f7f6d6
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:92b7ce2af0325d11085a4e60194dfa62ec72f5606c192f2d9cdfb4d8c86b4a0c
   '3.9.2':
@@ -878,6 +939,8 @@ dart_checksums:
       linux-arm: sha256:6b7d758f64ec94af2933a0d92238339eb9e179a0d61ebd4f9095ac675f4ad263
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:d62f75f3f1bfb44a22fbd5cf0a5b47c758516ceca5dcc7bcec88896e2583e7ba
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:f7a8c7ac419ef589fff5a1ca10a0dd7e3059c254fef065fb2f5b7a3f35e95217
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:f46190c90cb0842f7274c71b42db07c51607291c8fdb0c078f05b6fbc23b2da3
   '3.9.3':
@@ -892,6 +955,8 @@ dart_checksums:
       linux-arm: sha256:19eb5aefdeb2322fb4cd6f6353f5acfa8a6e737307bcf83e066c648762996911
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:8847c4847bf77aed958c062bccf8d595795ed484876712680baf4c6c8317c356
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:cd0fbcdcfbaf5455b05355a7ecac8811651b65bb8901e3520d85693070af2e59
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:0882dc1fe693161190cbc50e73cda4cfbfc4d3dd65270c9424e6f698b2f180a0
   '3.9.4':
@@ -906,6 +971,8 @@ dart_checksums:
       linux-arm: sha256:8490f1d4a137e6b9edc628f7fe56bfa2d93ea22d07981b37bcb08c4248f03be8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:21790958b6c65cb57a1a3c3fb508f44ddcfb77b822a090039ee47e583fcde0e8
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:9f1c7fb1d742c2962a19d09e9698f601e001855ddc63a5ecc5ae5732144c88be
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.9.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:d93e23a5ee0d5d4422e38b2eac9078f42ab44ba89ee659bb0a454719b576b284
   '3.10.0':
@@ -920,6 +987,8 @@ dart_checksums:
       linux-arm: sha256:b91536edbcafc0d6389b8db6d1677bac0c608a1578fdf7c919b47b439aa044f1
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:688603283b9a9e7833da53eb5b3a07d78fea9c51fdd925bbfd922775d4ba5ea3
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:dafc564768e0063170e5f0c663b90c3b4570ad3cd39c9bff3790f03e6b8554bb
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:2dee817d53810daa5c3f680ea978547a72430a6e2261d8a9f2fa139fef372c55
   '3.10.1':
@@ -934,6 +1003,8 @@ dart_checksums:
       linux-arm: sha256:4b2e148019dfa1c1703ccc86aea45fe711ed09f190d853a26c172b5b962bf5bd
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:60d33687806781175723f4cb7def7adf83ee0f981ca997d2eece40f975526b4c
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:1c21d9b9223a19b356a493b06b16000645cc45a56dce51db0de96eda8be5381e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:d72f7d88c4ae61a7eb2f0abc09daea355fa801a145f2c78196a2871f1a5ccead
   '3.10.2':
@@ -948,6 +1019,8 @@ dart_checksums:
       linux-arm: sha256:c5aee772e3358f358e386189eb50fefb6c3b3f7c5139e9efe19e76a1f5fa2cad
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:9c4a5d4de58dd0dac1f8db0c7c642916f7dcae9d2a7e3332cd3d5e869d10010d
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:2d52411bfefe30828193ba0a72b49fa53686856abd40a70aa89bf5425ba13b17
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:77d5a110d048a9c3093e8b74f82d933c8ea9353fb7706b0f6e755062049752ef
   '3.10.3':
@@ -962,6 +1035,8 @@ dart_checksums:
       linux-arm: sha256:c9c63650ef6255cf979ae3382b25fe3c158be7d28522f91bf4a43ff099425bb3
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:478986a2089cbfc6ac169bad356f90b13e291cfa4728e39fd45ac357ef7fa7df
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:251b76d37f27ffa6b8dbfe7c4832cc576644171a4af5526ddefcc08fcb5a95d0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:932d848db4effdd9e08a0d0062a9781245de1d5074569853110e2afd505e22c9
   '3.10.4':
@@ -976,6 +1051,8 @@ dart_checksums:
       linux-arm: sha256:2dd412046e8d9fbe429c6fb5f1c042b27f081720c1f1e36a25cc367b7bbe7c52
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:828faa614fc2dfcc0d0b44ec646f95d69433124ce0c81a546e75ddd8a5f9a4fa
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:1d120852e8406b0b68e42b5494e86c7896e82149018f0478ea956e6803a12c8e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:c034160fcfe886f242b460cfe7020fed7ae6c9031abb3bafd759393aa116e5e2
   '3.10.5':
@@ -990,6 +1067,8 @@ dart_checksums:
       linux-arm: sha256:012bd1693bf3d1b9e41c4fdd709812873efcec03efde15392e09c374ba54b95e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.5/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:4e7ff12dca0ce9a2eba6635a90b74e63dcb8c72d4e055b8e0bbc037e871065b9
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.5/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:9073653045faba70b91fa22bf16e94e15418b3286ec4f76b64f65bc5a0fe84fe
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.5/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:d77442fd97d0b5a8968dde21be67d281707897fb17ba241dde0914338221af2e
   '3.10.6':
@@ -1004,6 +1083,8 @@ dart_checksums:
       linux-arm: sha256:2bd447cb87dec1584432968b2d1637b466960bd367528287fe907a73854c8c95
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.6/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:2f4bb013b7efbca6f9178795c2ca4bf1f3d4874abfc18da974566cc2d9a65aec
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.6/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:6f9fa3dca28e9b65b76095793054532d346db93ae2ff3a3f5a4211f2cb8d742c
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.6/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:0ba4dd08e8027b65f81c8ec98e02ead17b0c4ec3f24a26804d6fba7a7aff92d6
   '3.10.7':
@@ -1018,6 +1099,8 @@ dart_checksums:
       linux-arm: sha256:9638b38559de736ca6ee1fd4d78b23b3f6c8d341e20b657a2a44ca6b90afda86
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.7/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:81bdcd8828606981713c513e3d4377eeedec431c46bf35f3277c6abaf2d7bd51
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.7/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:dc3103fc6041556b816f07060c5a29d42b348886dbc8c5f34cb91a7f3bc7be9b
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.7/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:514138e05026a5c0101ac892ac2f63c6ca2d6681edd4fbde3d3af22f17b99bc2
   '3.10.8':
@@ -1032,6 +1115,8 @@ dart_checksums:
       linux-arm: sha256:bf800929f939aa2e5278194b10e6f8abf8a29b72d13bdb49cb2460cb316178f8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.8/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:584eea4c53f64feda68eba5dc4b2b024275c21003dfccd85a79e934faaac0921
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.8/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:02f03a8fd0743342bbbcae3f8d9ccd720b140f8dddb074b968e1a7ac8454dcc8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.8/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:fa4446617fb00a30872bf09b835bee4ef2485dbb543e39c9ea2b1aaaccf19286
   '3.10.9':
@@ -1046,6 +1131,8 @@ dart_checksums:
       linux-arm: sha256:6522808eaed1e0050a4185f296a5ce272663a55da6fc8d45aa6835929937ba97
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.9/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:67c98f9e6a694ed3cb362634372d69473040b3712836d42cafcdb3c56c0a04eb
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.9/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:46be101aa577bcac69c0eda6cdf4ab830f16bb9e0661b9d6b0536af44ca3779f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.10.9/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:f3a9bbcce80384ed431376262beade4c67d8cd1de232a6eef49817cad6cb3fa7
   '3.11.0':
@@ -1060,6 +1147,8 @@ dart_checksums:
       linux-arm: sha256:544e6137a072d73451148db128bfeb7fb73992615537b81d641b3396983c6884
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:76bfef5c809c082177df6c51bbf4800d8d4d755f2e96fb75162bf8d2b032ef83
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:07b8733bf47425e4b1111c63b402966cdfbb08d25b1b44f2970250acc5bc4628
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:1a054a2d17fb49e7903b382ad01b25461fdd5b8268b75af4272b2f676533376b
   '3.11.1':
@@ -1074,6 +1163,8 @@ dart_checksums:
       linux-arm: sha256:69afd778175725c9ef25a7d6ca52c1a84f0e803cd8e8c39b76ff7667e7933d0a
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:17645c94014b1b46a100e4135b64235cf9c19f9c9a3fb814959ae8293f35e98c
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:7acca59fa74b057b78e4e8a1c3dba32cd5f8dceead5e7a04dd2e472ecc52e11c
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:61e5913c3118422fcfaf0aaefb87ac9a7105f5836b4793f69e9527701cab4698
   '3.11.2':
@@ -1088,6 +1179,8 @@ dart_checksums:
       linux-arm: sha256:1a92197956e98fb98f2a10a841337ca3e21ab072401fadbe513a4009c0c81d7f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c594d646319a755d332e8d438e1a0693214e73b2fbb798d0a72d909373ba6646
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:132f9f10a374c67ba385b53aabf9add9a026fe3a4b3f19a50a1548c53a1f5f3a
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:53e723fd16ab42036ca6933abe95e7c30a0fda9c3239b32e8e9210907a1a32aa
   '3.11.3':
@@ -1102,6 +1195,8 @@ dart_checksums:
       linux-arm: sha256:7994384fe0ce1c26ff7da2ba3d49a4c46fad471d6c252d79c742415aa464f066
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:69edeb88a9adebd64019cbec13285433943f0f24aa79d9d108fdcd69fc84ac2e
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:ed6031e6895fa18f4dae7eb901916f2ddcf38d8c774f9db1a246b09e8ade949f
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:97bcaf959771b29be94f352ce453e24c4e60b9368fe5e9803052ecacaff1dea1
   '3.11.4':
@@ -1116,6 +1211,8 @@ dart_checksums:
       linux-arm: sha256:cc095a2dcfa4351c24596108143dde3cfaab0209c288a92a39047ac468d921f8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c35ba6f0de1f5ebbf23506612bffc347c7ba94c3a4c75110cab1157892166d3c
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:65871a0c78e9c3f807825234a06d62c886aa1fddfeeb74afcab28595942f4797
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:c7ba740dd776a18a492b7ef8691e389665f34076f91ede818b864dbc2ef517c3
   '3.11.5':
@@ -1130,6 +1227,8 @@ dart_checksums:
       linux-arm: sha256:27a3fd1eed416866171c833e98081d051ec7667d6c6f1d4a6d8f5637ac852433
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.5/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:50e9aba58f8717943854778a73074e63a80c42054355d35e2732a0cc0824a2fb
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.5/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:c4b5be61da02b440e82b02cf9084cafbbdd401b4bff1c436afcf0d634d696f40
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.5/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:044b9c58f45c7e8b67467395eaad469f67cd8797a73fbd1d2bb8a89a53b2dcba
   '3.11.6':
@@ -1144,6 +1243,8 @@ dart_checksums:
       linux-arm: sha256:ba594177d23c372c02a80dbeacd418094f78f44bfb67a60636cc32eafb662185
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.6/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:3c1299f468eba0fd77cf9b82d7e768382c1e980837b60ca774a2ceb4f9d7db4b
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.6/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:e851173310f74901423b8ebab27fccd15d0f166f682b346fb8c553b1c39bac09
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.11.6/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:cb080649faa30708c934890c60fcb065077bcc53c762383dc32666efe92bc276
   '3.12.0':
@@ -1158,6 +1259,8 @@ dart_checksums:
       linux-arm: sha256:c8919bba2fa9f72801d709485fcff27f73f0cc58d3f3f5dd056a44a317848ffc
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:17e901b9029c1be256c64d937595725a242b2052dab810d7d10f715bed7b6d90
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:f603a24bdaa9fc31c498c558bfeed8e3ebab84c0e085974eb5849c1cec756b3e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:40f935b113b4e115898e9e945a31fcf9a42a316faa731d290e368c4745219428
   '3.12.1':
@@ -1172,6 +1275,8 @@ dart_checksums:
       linux-arm: sha256:51dfead169350b452a24230b9bcbbf11ac15cda3f993dab32c63a51b3689bbb5
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:b44087930108f6d7f56bf580a02d5d2a97ff94519c5a288339982202e1b4c481
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:32d0b8c2ee819ba5df76a22702bc254e3d3a460760e1e11690c17ac7877f6289
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:c7af2bfc518ee1c429d5c4c5914588d35efa3aae16650b0b10b5805dc9f22269
   '3.12.2':
@@ -1186,6 +1291,8 @@ dart_checksums:
       linux-arm: sha256:659fd41329db2c17e5f186c351fff50ac026b0ed1770a6ace712364d309b4a39
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:f82c83ece7d168047550dfd4a664e4071ac7c488bddb72dc43102c22d7e0b518
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:c11cf4764fabac705118c02fc4ee3bf3b7210ac6919329ead8ceed5cf63a4820
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.12.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:77fd96c823ed09a85e58209a2c5f16b0fc02e5ed4f3e3d46fddf4be763d498d6
   '3.13.0':
@@ -1200,6 +1307,8 @@ dart_checksums:
       linux-arm: sha256:d75787da6fcba9362ddcf0643443b04962e280ab09dc48b05ab49e6538e013ee
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:20141a0653327939bb20c4b87b231226beba1128d8a9aedbb30cb5af1a2790d4
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:566bea687095b17bfd5bcf987609d601a5be4c7b8371cf39d4effa733c7b5851
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:8480a527e621e9b06f1121cb4f56204e5c2b07851021cbe63965399de4d7f407
   '3.13.1':
@@ -1214,6 +1323,8 @@ dart_checksums:
       linux-arm: sha256:b17aec791a0930fbe7f3d9bbf870748107ffda99a946f68be940577c116974bf
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:5141d5ac62dabfcf0d3dd8fbf5c4d143d0092ef42fad0f25f6cf6587e5cfc3bf
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:99242e5e64a2bd070c7fdc9cc422de35435abe1c8bc596de9f7d10dadf6a4a18
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:f3fd0fa8f3bc7982bbf08eb1bca84148fb4ee0767e75faa07ec9c11c40ab2ff7
   '3.13.2':
@@ -1228,6 +1339,8 @@ dart_checksums:
       linux-arm: sha256:c34c656a004d5117fdd05165a4cad56540900a81b424d98c45ec8cbd7bd50e95
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:e4b2dd93bb3e7da2a2c5e1215d94c5da2e0ece0ed41b9f26c3d7e98baa659c7c
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:b7293b0158d4f9d4b17a9337f90d0917d4c56c16756474a405535fb28bcd45dc
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:5864cd712e87884a4b094e79f894411c7dcb49dbacc2367b67d32dfcf758c28d
   '3.13.3':
@@ -1242,6 +1355,8 @@ dart_checksums:
       linux-arm: sha256:404cf65532c20a51dd5831c089fec252d04c187f0a46a7e73d1121fae8e2a4d9
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c59c535623f3ab9717e8755237df695f153fb3af3bfb0f6c281b2eb4fefe669e
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:4cb300aefb189d736c19fa7bba13c3406cea79cc6b1eb5893970b1f7c6ce601e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:30c789415dcd14d3d28f8ab85a92bbd0bc6c8782f4c235d12dbd2d17f9b5d46e
   '3.13.4':
@@ -1256,6 +1371,8 @@ dart_checksums:
       linux-arm: sha256:72c5fa3ce50e6c1c2b42c6c6d3e1df28638497a12e0c7e64fce88d44994c2f1c
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:1d545609bdf9da6fb5e68fbd96a599e2836e44ee64379991bd4493ee764d2fdb
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:886aec1d3bc2ee55ac761ad0c4e97e0b0a8a20a5e2e23afafc6ddb82596de01e
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:c38bcecee16b348694d4acc72b3781e5fa0e8766a4d0d1576182c7204ab3d763
   '3.13.5':
@@ -1270,6 +1387,8 @@ dart_checksums:
       linux-arm: sha256:2c33146273ebc79e46bc06c9d46eaf1c9e36e25a361bd919259b89d231889f91
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.5/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:19a731647c3ed55058ee46dde00330150e6a8729bb6121b4a31e86084c8a3e6d
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.5/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:7fe6ecc5134bd34e4aa472fe3aadf324aef06bc7f57e11046d0319f9bc91e6c8
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.5/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:aed8e4a8932ce8fa18ea32f990e43b4a1c9390a4c73777ab6fdf77fc9f4524d1
   '3.13.6':
@@ -1284,6 +1403,8 @@ dart_checksums:
       linux-arm: sha256:9c170d73f35f990efceda4c141a062a14142f0b7b45527a4947c25f5d3c8af24
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.6/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:73753a2e009505a2ba0d0c0bd449e248001a01984c805a3fcc19671dbb9616b1
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.6/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:2647c129b19bdb23b6dc4b9f6f8dc9699f173694cb7f5ed667379c35e1fc7651
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.6/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:95e16f71ebb80f41ba9dfcdc0c603bd3d4e2ce6aab586f4c14b229fb49597672
   '3.13.7':
@@ -1298,6 +1419,8 @@ dart_checksums:
       linux-arm: sha256:05de30a7f588bcaef5e826b27ef262bd48eba02e46dc14726d64df2d4845039b
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.7/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:887cbb763bc4a1d6f3d7c34a6ea08f0f05211807abf98c06d6e4263907ccac1a
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.7/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:e692b8ded49ad1a7f36c34973b2086085704c1e4c2ccfa94fb5d19725a16d048
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.13.7/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:3b31d9f90b27861f29842d378f39f98ce9e60910042334f950ef5702f174fb81
   '3.14.0':
@@ -1312,6 +1435,8 @@ dart_checksums:
       linux-arm: sha256:ec85c228e7f0acd314c5c8e164f1629b79bddd03c243c31f80ad209420c73ac0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.0/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:2bb9a19418ced8d9f5cc9e7faa2dcbbc7dc93882b287b8cd8db859efa191c888
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.0/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:c6ffdd6cb60a231611ee47aa3ad744f36949f77618c36adc1cbba5877050eaf5
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.0/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:9364024364325137b0db4cbfd36b178dd76ade7ec2f496846fc1e7e5bea6a681
   '3.14.1':
@@ -1326,6 +1451,8 @@ dart_checksums:
       linux-arm: sha256:f4296ab09348630716370bb93a538c54b9f7aa5a5d7f8990a464f93a00d89ddb
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:c6e5581d478ac43ecf7d7028798b1bd10aef509f5e351184c755ec7eeeb1bea9
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:19bd97a25f3acde226a8b595b53dbf3e4f47295ece50f99b474521ef34f279c0
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.1/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:fb2550f71e3408f2a69ff6ee29573f341991a927f8bc9ad0601dd3c9b19945c8
   '3.14.2':
@@ -1340,6 +1467,8 @@ dart_checksums:
       linux-arm: sha256:c73143e0248e680fce15af97da8e51ad9aa05e49017b2ab1e7dcfa6106b6cc85
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:f650677bdd7686bf8bc56932b57e21983a570f327a3c089a24a3e8a62b22eb53
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:2363bc05eab54bb808f09750207b4849d239d0041b8c745b5a5204a6135c53b1
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.2/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:8b30218b7fa0c138c86b10b2d235cf10d1cfddd78470bc28e27cea3b793c9ad5
   '3.14.3':
@@ -1354,6 +1483,8 @@ dart_checksums:
       linux-arm: sha256:9c210f053e33fc0e73a78b8821dd22cd1634efd30c7b0158856237c95773b29a
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.3/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:d461797668f5445d28ef31f2d500ad851498ddef75a180cb3deca5e7a2df6e9a
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.3/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:49d21d2587908faf4c0fcc1a2f779a6259907c0fd2f46b914d9385703894e374
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.3/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:a8928d3f81fe5cb6eb5ef6769a9576b944f5ae0d5a25245d31c1e53dde58c12a
   '3.14.4':
@@ -1368,5 +1499,7 @@ dart_checksums:
       linux-arm: sha256:ccdb79e8c7dbee7abbed2b89c273b4a31404e25e815be7a32a452a754d8053fe
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-linux-arm64-release.zip.sha256sum
       linux-arm64: sha256:be4cb7cfdcd6902e470ce964ade174194a6f5bbdff6eab4fc3fe163343088e40
+      # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-linux-riscv64-release.zip.sha256sum
+      linux-riscv64: sha256:340394de5a93ada2d84f06e1e2d6f5f9eb43e0fa3a60e2958124be75281f8231
       # https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-windows-x64-release.zip.sha256sum
       windows-x64: sha256:b57628aae2e7c0a98c158365fab4d1dd48be9c1000aae15913d3d577c7bee7f2
