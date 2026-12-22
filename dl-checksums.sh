@@ -48,6 +48,7 @@ dl_ver() {
     dl "$ver" "$channel" linux ia32 optional
     dl "$ver" "$channel" linux arm
     dl "$ver" "$channel" linux arm64
+    dl "$ver" "$channel" linux riscv64 optional
     dl "$ver" "$channel" windows ia32 optional
     dl "$ver" "$channel" windows x64
 }
