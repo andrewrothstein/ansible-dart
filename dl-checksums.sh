@@ -53,6 +53,6 @@ dl_ver() {
     dl "$ver" "$channel" windows x64
 }
 
-for v in "${@:-3.14.4}"; do
+for v in "${@:-3.14.5}"; do
     dl_ver "$v"
 done
